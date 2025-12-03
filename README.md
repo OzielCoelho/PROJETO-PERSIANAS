@@ -44,9 +44,3 @@ node backend/scripts/test_api.js
 Este script faz:
 - GET /api/persianas
 - POST /api/pedidos (payload de exemplo)
-
-## Próximos passos
-- (Opcional) Replicar o layout e componentes do repositório externo `https://github.com/wesleybatiista/persianas` — já comecei a integrar o CSS e as páginas principais. Se quiser, posso importar mais componentes e imagens.
-- (Opcional) Adicionar validação de formulário e testes de integração mais completos.
-
-Se quiser que eu proceda com a replicação completa do layout externo, confirme e eu vou migrar os componentes e assets restantes.
